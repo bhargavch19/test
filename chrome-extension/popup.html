@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UUID Extractor</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>UUID Extractor</h1>
+            <p>Extract UUIDs from page elements</p>
+        </header>
+
+        <div class="controls">
+            <button id="toggleHoverBtn" class="btn-toggle">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M8 3L8 13M3 8L13 8" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="8" cy="8" r="6" stroke="white" stroke-width="1.5" fill="none"/>
+                </svg>
+                <span id="hoverBtnText">Enable Hover Mode</span>
+            </button>
+        </div>
+
+        <div class="controls">
+            <button id="extractBtn" class="btn-primary">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M8 2V14M2 8H14" stroke="white" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                Extract UUIDs
+            </button>
+            <button id="exportBtn" class="btn-secondary" disabled>
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <path d="M8 2V10M8 10L11 7M8 10L5 7M2 12V13C2 13.5523 2.44772 14 3 14H13C13.5523 14 14 13.5523 14 13V12" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                Export JSON
+            </button>
+        </div>
+
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search UUIDs..." disabled>
+        </div>
+
+        <div class="stats" id="stats" style="display: none;">
+            <span>Found <strong id="count">0</strong> UUIDs</span>
+        </div>
+
+        <div id="uuidList" class="uuid-list">
+            <div class="placeholder">
+                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                    <path d="M24 4L24 44M4 24H44" stroke="#ccc" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="24" cy="24" r="20" stroke="#ccc" stroke-width="3"/>
+                </svg>
+                <p>Click "Extract UUIDs" to get started</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
